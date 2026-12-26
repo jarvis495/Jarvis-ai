@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050b16">
+<title>J.A.R.V.I.S.</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar"><div class="brand"><span class="brand-dot"></span> STARK INDUSTRIES <i> / PERSONAL AI</i></div><div class="status"><span></span> SYSTEM ONLINE</div></header>
+<main class="hud">
+  <aside class="side left">
+    <section class="panel"><div class="panel-title">SYSTEM STATUS</div><div class="metric"><b>ONLINE</b><small>CORE SYSTEM</small></div><div class="line"></div><div class="tiny-row"><span>VOICE MODULE</span><em>READY</em></div><div class="tiny-row"><span>AI CONNECTION</span><em id="connection">STANDBY</em></div></section>
+    <section class="panel orbit-panel"><div class="panel-title">NEURAL NETWORK</div><div class="radar"><div class="radar-core"></div><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="sweep"></div></div><small class="muted">WAITING FOR INPUT</small></section>
+  </aside>
+
+  <section class="center">
+    <div class="eyebrow">JUST A RATHER VERY INTELLIGENT SYSTEM</div>
+    <div class="reactor" aria-label="JARVIS hologram">
+      <div class="arc arc-a"></div><div class="arc arc-b"></div><div class="arc arc-c"></div>
+      <div class="ticks"></div><div class="core"><div class="core-inner">J<span>.</span>A<span>.</span>R<span>.</span>V<span>.</span>I<span>.</span>S<span>.</span></div><small>AI CORE</small></div>
+    </div>
+    <h1>J.A.R.V.I.S.</h1><p class="subtitle" id="subtitle">SİSTEM HAZIR · KOMUTUNUZU BEKLİYORUM</p>
+    <div class="chatbox">
+      <div id="messages" class="messages"><div class="welcome">İyi akşamlar efendim. Size nasıl yardımcı olabilirim?</div></div>
+      <form id="chat-form"><input id="prompt" autocomplete="off" placeholder="JARVIS'e bir komut verin..." aria-label="Mesaj"><button class="send" type="submit" title="Gönder">➤</button><button class="mic" type="button" id="mic" title="Sesle konuş">🎙</button></form>
+      <div class="hint">ENTER: GÖNDER&nbsp;&nbsp; / &nbsp;&nbsp; MİKROFON: SESLİ KOMUT</div>
+    </div>
+  </section>
+
+  <aside class="side right">
+    <section class="panel"><div class="panel-title">ENVIRONMENT</div><div class="big-value" id="clock">--:--</div><small class="muted">LOCAL DEVICE TIME</small><div class="line"></div><div class="tiny-row"><span>INTERFACE</span><em>ACTIVE</em></div><div class="tiny-row"><span>DEVICE</span><em>MOBILE</em></div></section>
+    <section class="panel"><div class="panel-title">QUICK COMMANDS</div><button class="quick" data-msg="Kendini kısaca tanıt.">IDENTIFY YOURSELF <b>↗</b></button><button class="quick" data-msg="Bugün için kısa bir plan öner.">PLAN MY DAY <b>↗</b></button><button class="quick" data-msg="Bana ilginç bir teknoloji bilgisi anlat.">TECH INTEL <b>↗</b></button></section>
+  </aside>
+</main>
+<footer>J.A.R.V.I.S. INTERFACE <span>•</span> MOBILE HUD v1.0 <span>•</span> SECURE SESSION</footer>
+<script src="/static/app.js"></script>
+</body></html>
